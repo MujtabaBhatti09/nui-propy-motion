@@ -38,3 +38,5 @@ const m = useMotion();
 Presets: `fadeIn fadeInUp fadeInDown fadeInLeft fadeInRight zoomIn zoomOut popIn slideUp slideDown slideLeft slideRight spinIn`.
 
 For exit animations, call `ref.current.animate({ opacity: 0 }).finished.then(() => setOpen(false))` and only unmount after that.
+
+Official NitroUI docs (check here for any API not covered above): https://nitro-ui.com/docs

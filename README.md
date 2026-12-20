@@ -1,8 +1,12 @@
 # nui-propy-motion
 
-Native animations for [NitroUI](https://github.com/margelo/nitro-ui). They run on the UI thread through NitroUI's `view.animate` and `view.animateSpring`, so you don't need Reanimated. Every prop from [`nui-propy-wind`](https://github.com/MujtabaBhatti09/nui-propy-wind) works on the animated views too.
+Native animations for [NitroUI](https://nitro-ui.com). They run on the UI thread through NitroUI's `view.animate` and `view.animateSpring`, so you don't need Reanimated. Every prop from [`nui-propy-wind`](https://github.com/MujtabaBhatti09/nui-propy-wind) works on the animated views too.
 
 It is the NitroUI version of [`rn-propy-motion`](https://github.com/MujtabaBhatti09/rn-propy-motion).
+
+
+> **New to NitroUI?** NitroUI is new (December 2026). Read the official docs first:
+> [Docs](https://nitro-ui.com/docs) · [Installation](https://nitro-ui.com/docs/installation) · [Layout](https://nitro-ui.com/docs/layout) · [Gestures](https://nitro-ui.com/docs/gestures) · [Animations](https://nitro-ui.com/docs/animations)
 
 ```bash
 bun add nui-propy-motion nui-propy-wind
