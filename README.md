@@ -5,6 +5,12 @@ Native animations for [NitroUI](https://nitro-ui.com). They run on the UI thread
 It is the NitroUI version of [`rn-propy-motion`](https://github.com/MujtabaBhatti09/rn-propy-motion).
 
 
+
+> [!WARNING]
+> **Early release, not yet tested on a device.** NitroUI itself is brand new (December 2026). This package is built against the published NitroUI APIs and passes TypeScript checks, but it **has not been run in a real NitroUI app yet**. Expect rough edges.
+>
+> **Issues and contributors are very welcome.** If something doesn't render or behave as documented, please [open an issue](https://github.com/MujtabaBhatti09/nui-propy-motion/issues) with your NitroUI version, platform (iOS/Android) and a snippet. Pull requests with fixes, device screenshots or tests are appreciated. See [Contributing](#contributing).
+
 > **New to NitroUI?** NitroUI is new (December 2026). Read the official docs first:
 > [Docs](https://nitro-ui.com/docs) · [Installation](https://nitro-ui.com/docs/installation) · [Layout](https://nitro-ui.com/docs/layout) · [Gestures](https://nitro-ui.com/docs/gestures) · [Animations](https://nitro-ui.com/docs/animations)
 
@@ -84,6 +90,14 @@ It uses a native `PanGestureRecognizer`. The card follows your finger and tilts.
 
 - NitroUI's `Animator` has no completion callback, so `finished` and `onAnimationComplete` run on a timer of duration + delay.
 - Animatable values are limited to what NitroUI animates natively: opacity and transforms. To animate layout such as width or height, change state, or animate `scale`.
+
+## Contributing
+
+This package is young, and real-device feedback is the most valuable contribution right now.
+
+1. **Report:** [open an issue](https://github.com/MujtabaBhatti09/nui-propy-motion/issues) with your NitroUI version, platform, a minimal snippet and what you expected.
+2. **Fix:** fork the repo, then `bun install`, `bun run typecheck` and `bun run build`. Open a PR against `main` that describes what you tested and on which device.
+3. **Verify:** if a component works on your device, a comment or screenshot in an issue helps too, because it tells others what's confirmed.
 
 ## License
 
