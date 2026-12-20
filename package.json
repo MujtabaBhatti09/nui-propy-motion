@@ -1,0 +1,49 @@
+{
+  "name": "nui-propy-motion",
+  "version": "0.1.0",
+  "description": "Native UI-thread animations for NitroUI: MotionView with presets, springs, loops, useMotion hook and SwipeableBox. Built on nui-propy-wind.",
+  "license": "MIT",
+  "author": "Mujtaba Bhatti",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MujtabaBhatti09/nui-propy-motion.git"
+  },
+  "homepage": "https://github.com/MujtabaBhatti09/nui-propy-motion#readme",
+  "bugs": "https://github.com/MujtabaBhatti09/nui-propy-motion/issues",
+  "keywords": [
+    "nitro-ui",
+    "nitroui",
+    "animation",
+    "motion",
+    "spring",
+    "swipe",
+    "propy"
+  ],
+  "main": "./dist/index.js",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "SKILL.md",
+    "LICENSE"
+  ],
+  "sideEffects": false,
+  "scripts": {
+    "build": "tsup src/index.ts --format cjs,esm --dts --clean --external react --external nitro-ui-renderer --external nui-propy-wind",
+    "typecheck": "tsc --noEmit"
+  },
+  "peerDependencies": {
+    "nitro-ui-renderer": ">=0.6.0",
+    "nui-propy-wind": ">=0.1.0",
+    "react": ">=19"
+  }
+}
